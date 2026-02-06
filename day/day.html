@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Beautiful Web Page</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f2f2f2;
+}
+
+header {
+    background: #2196F3;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #2196F3;
+}
+
+.gallery img {
+    width: 250px;
+    height: 160px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #333;
+    color: white;
+}
+
+button {
+    padding: 10px 20px;
+    background: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1976D2;
+}
+</style>
+
+<script>
+function message() {
+    alert("Thank you for visiting!");
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to My Web Page</h1>
+    <p>Simple One Page Website</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>I am learning HTML, CSS and JavaScript to create websites.</p>
+</section>
+
+<section>
+    <h2>Image Gallery</h2>
+    <div class="gallery">
+        <!-- Replace these image names with your images -->
+        <img src="photo1.jpg" alt="Photo 1">
+        <img src="photo2.jpg" alt="Photo 2">
+        <img src="photo3.jpg" alt="Photo 3">
+    </div>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>Email: example@gmail.com</p>
+    <button onclick="message()">Click Me</button>
+</section>
+
+<footer>
+    © 2026 My Website
+</footer>
+
+</body>
+</html>

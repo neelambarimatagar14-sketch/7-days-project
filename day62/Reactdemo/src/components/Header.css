@@ -1,0 +1,22 @@
+.main-parent{
+    display: flex;
+    flex-direction:column;
+    color:rgb(240, 122, 11);
+    border: 5pxpx solid rgb(238, 7, 150);
+    background-color: blueviolet;
+}
+.box1{
+    height: 300px;
+    width: 300px;
+    border: 8px solid rgb(7, 6, 8);
+    display: flex;
+    text-align: center;
+}
+.box1-hover{
+    box-shadow: 40px;
+}
+
+.image-style{
+    height: 280px;
+    width: 300px;
+}

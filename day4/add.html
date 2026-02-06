@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> 
+
+    <style>
+        .maindiv{
+            display: flex;
+            flex-direction: column;
+            justify-content: start;
+            align-items: center;
+            height: 100vh;
+        }
+    </style> 
+
+</head>
+
+
+<body>
+
+    <div class="maindiv">
+        <h1>Todos Project</h1>
+
+        <div>
+
+    <input type="text" name="" id="uservalueid" placeholder="enter any task" fdprocessedid="ils9oeg">
+    <button onclick="status()" fdprocessedid="piof1e">Add</button>
+    <ol id="orderedlistid"><li>nani<button fdprocessedid="pewuo">Edit</button><button fdprocessedid="kj66b">delete</button></li><li>mamu<button fdprocessedid="5tjp68">Edit</button><button fdprocessedid="rirpll">delete</button></li><li>mango<button fdprocessedid="244df">Edit</button><button fdprocessedid="ppr8ah">delete</button></li><li>orange<button fdprocessedid="kiqknr">Edit</button><button fdprocessedid="1lo6o">delete</button></li><li>234<button fdprocessedid="btxwn">Edit</button><button fdprocessedid="x7xv3m">delete</button></li><li>My name is nandini<button fdprocessedid="lirgrk">Edit</button><button fdprocessedid="ctxr19">delete</button></li><li>I am a lazy<button fdprocessedid="bhb53q">Edit</button><button fdprocessedid="5q0szu">delete</button></li></ol>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        let orderedlist=document.getElementById("orderedlistid");
+        let userenteredvalue=document.getElementById("uservalueid");
+        let array=[];
+
+        function status(){
+            if(userenteredvalue.value===""){
+                alert("Enter any task");
+            }else{
+                array.push(userenteredvalue.value);
+                userenteredvalue.value="";
+                orderedlist.innerHTML="";
+                render();    
+            }
+        }
+
+        function render(){
+                    array.forEach((item,index)=>{
+                        let list=document.createElement("li");
+                    list.textContent=item
+                    orderedlist.appendChild(list)
+                    let editbutton=document.createElement("button");
+                    editbutton.textContent="Edit";
+                    editbutton.onclick=function(){
+                        let userupdatedValue=prompt("enter upted value",items);
+                        array[index]=serupdatedValue;
+                        orderedlist.innerHTML="";
+                        console.log(array);
+                        render();
+                    }
+                    list.appendChild(editbutton);
+
+                    let deletebutton=document.createElement("button");
+                    deletebutton.textContent="delete";
+                    deletebutton.onclick=()=>{
+                        array.splice(index,1)
+                        orderedlist.innerHTML="";
+                        render();
+                    }
+                    list.appendChild(deletebutton);
+                })
+
+                    }
+                        
+                                  
+            
+    </script>
+
